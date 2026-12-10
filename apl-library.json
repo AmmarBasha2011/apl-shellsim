@@ -3,7 +3,7 @@
  "package": "shellsim",
  "version": "1.0.0",
  "title": "مكتبة shellsim للغة APL",
- "description": "مكتبة shellsim للغة APL. كلمات عربية للغة APL تلف حزمة shellsim.",
+ "description": "بيئة أوامر داخلية للاختبار بأسماء عربية: الحزم والمحاكاة.",
  "entry": "shellsim_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
